@@ -3050,6 +3050,62 @@
       "action": "coverage-measured",
       "details": "6/23 repos measured",
       "status": "success"
+    },
+    {
+      "timestamp": "2026-11-29T13:09:42.229Z",
+      "source": "build-dashboard",
+      "action": "security-posture",
+      "details": "Avg score: 35/100, 23 critical issues",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-11-29T13:09:42.789Z",
+      "source": "security-registry",
+      "action": "registry-updated",
+      "details": "avg 6.1/10, 3585 risk pts, +0/-0",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-11-29T13:10:42.733Z",
+      "source": "build-dashboard",
+      "action": "template-drift",
+      "details": "Drift: 10%, 19 drifted templates",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-11-29T13:11:43.005Z",
+      "source": "build-dashboard",
+      "action": "dora-metrics",
+      "details": "DORA: high, deploy 0/wk, lead 22.2h, MTTR 10.7h",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-11-29T13:12:00.756Z",
+      "source": "build-dashboard",
+      "action": "cost-monitor",
+      "details": "CI cost: 44090min total, 273min wasted, ~$336.72/mo",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-11-29T13:14:02.454Z",
+      "source": "build-dashboard",
+      "action": "compliance-report",
+      "details": "Compliance: avg 30/100, branch protection 0/23, CI 22/23, review coverage 0%",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-11-29T13:14:03.026Z",
+      "source": "scan-and-configure",
+      "action": "recommendations-generated",
+      "details": "237 recommendations across 37 repos (3 critical, 175 high)",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-11-29T13:15:12.322Z",
+      "source": "build-dashboard",
+      "action": "dashboard-built",
+      "details": "36 projects, avg health 58",
+      "status": "warning"
     }
   ]
 }
