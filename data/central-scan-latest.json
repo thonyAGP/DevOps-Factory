@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "date": "2026-11-23",
-  "totalFindings": 814,
+  "date": "2026-11-30",
+  "totalFindings": 820,
   "repos": [
     {
       "name": "DevOps-Factory",
@@ -136,9 +136,9 @@
         {
           "scanner": "jscpd",
           "status": "findings",
-          "findings": 1059,
+          "findings": 1061,
           "bySeverity": {
-            "DUPLICATION": 1059
+            "DUPLICATION": 1061
           },
           "top": [],
           "metrics": {
@@ -233,13 +233,13 @@
         {
           "scanner": "jscpd",
           "status": "findings",
-          "findings": 469,
+          "findings": 465,
           "bySeverity": {
-            "DUPLICATION": 469
+            "DUPLICATION": 465
           },
           "top": [],
           "metrics": {
-            "duplicationPct": 12.99
+            "duplicationPct": 12.96
           }
         }
       ]
@@ -704,8 +704,46 @@
       "name": "Lanceur_Claude",
       "repo": "thonyAGP/claude-launcher",
       "stack": "unknown",
-      "cloned": false,
-      "scanners": []
+      "cloned": true,
+      "scanners": [
+        {
+          "scanner": "gitleaks",
+          "status": "clean",
+          "findings": 0,
+          "bySeverity": {},
+          "top": []
+        },
+        {
+          "scanner": "semgrep",
+          "status": "findings",
+          "findings": 10,
+          "bySeverity": {
+            "ERROR": 1,
+            "MEDIUM": 6,
+            "WARNING": 3
+          },
+          "top": []
+        },
+        {
+          "scanner": "trivy",
+          "status": "clean",
+          "findings": 0,
+          "bySeverity": {},
+          "top": []
+        },
+        {
+          "scanner": "jscpd",
+          "status": "clean",
+          "findings": 1,
+          "bySeverity": {
+            "DUPLICATION": 1
+          },
+          "top": [],
+          "metrics": {
+            "duplicationPct": 0.3
+          }
+        }
+      ]
     },
     {
       "name": "analyse-negocio",
@@ -835,13 +873,13 @@
         {
           "scanner": "jscpd",
           "status": "findings",
-          "findings": 428,
+          "findings": 427,
           "bySeverity": {
-            "DUPLICATION": 428
+            "DUPLICATION": 427
           },
           "top": [],
           "metrics": {
-            "duplicationPct": 6.13
+            "duplicationPct": 6.12
           }
         }
       ]
@@ -875,23 +913,22 @@
         {
           "scanner": "trivy",
           "status": "findings",
-          "findings": 18,
+          "findings": 16,
           "bySeverity": {
-            "HIGH": 17,
-            "CRITICAL": 1
+            "HIGH": 16
           },
           "top": []
         },
         {
           "scanner": "jscpd",
           "status": "findings",
-          "findings": 637,
+          "findings": 656,
           "bySeverity": {
-            "DUPLICATION": 637
+            "DUPLICATION": 656
           },
           "top": [],
           "metrics": {
-            "duplicationPct": 4.21
+            "duplicationPct": 4.12
           }
         }
       ]
@@ -955,9 +992,9 @@
         {
           "scanner": "semgrep",
           "status": "findings",
-          "findings": 20,
+          "findings": 19,
           "bySeverity": {
-            "WARNING": 13,
+            "WARNING": 12,
             "ERROR": 7
           },
           "top": []
@@ -974,13 +1011,13 @@
         {
           "scanner": "jscpd",
           "status": "clean",
-          "findings": 526,
+          "findings": 617,
           "bySeverity": {
-            "DUPLICATION": 526
+            "DUPLICATION": 617
           },
           "top": [],
           "metrics": {
-            "duplicationPct": 2.88
+            "duplicationPct": 2.97
           }
         }
       ]
@@ -1132,9 +1169,9 @@
         {
           "scanner": "semgrep",
           "status": "findings",
-          "findings": 20,
+          "findings": 19,
           "bySeverity": {
-            "WARNING": 13,
+            "WARNING": 12,
             "ERROR": 7
           },
           "top": []
@@ -1151,13 +1188,13 @@
         {
           "scanner": "jscpd",
           "status": "clean",
-          "findings": 526,
+          "findings": 617,
           "bySeverity": {
-            "DUPLICATION": 526
+            "DUPLICATION": 617
           },
           "top": [],
           "metrics": {
-            "duplicationPct": 2.88
+            "duplicationPct": 2.97
           }
         }
       ]
