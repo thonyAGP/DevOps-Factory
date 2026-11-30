@@ -8323,25 +8323,20 @@
   },
   {
     "date": "2026-11-30",
-    "avgHealth": 57,
-    "failingCI": 3,
-    "passingCI": 21,
+    "avgHealth": 58,
+    "failingCI": 1,
+    "passingCI": 23,
     "totalOpenPRs": 120,
     "perProject": [
-      {
-        "name": "Boxmail_cleaning",
-        "health": 16,
-        "ciStatus": "fail"
-      },
-      {
-        "name": "FincaScout",
-        "health": 26,
-        "ciStatus": "fail"
-      },
       {
         "name": "Utilitaire_Webapp",
         "health": 41,
         "ciStatus": "fail"
+      },
+      {
+        "name": "Boxmail_cleaning",
+        "health": 46,
+        "ciStatus": "pass"
       },
       {
         "name": "CarAssist",
@@ -8415,6 +8410,11 @@
       },
       {
         "name": "claude-dev-config",
+        "health": 56,
+        "ciStatus": "pass"
+      },
+      {
+        "name": "FincaScout",
         "health": 56,
         "ciStatus": "pass"
       },
