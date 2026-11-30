@@ -1,121 +1,108 @@
-## Veille Technologique - Semaine du 2026-11-23
+## Veille Technologique - Semaine du 2026-11-30
 
-> 46 mises a jour detectees sur 29 sources
+> 31 mises a jour detectees sur 29 sources
 
 ### Claude & Anthropic
 
 | Projet | Version | Date | Breaking | Lien |
 |--------|---------|------|----------|------|
-| Claude Code | v2.1.330 | 2026-11-20 | - | [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.330) |
-| Claude Code | v2.1.329 | 2026-11-19 | - | [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.329) |
-| Claude Code | v2.1.328 | 2026-11-19 | - | [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.328) |
-| Claude Code | v2.1.327 | 2026-11-17 | - | [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.327) |
-| Claude Code | v2.1.326 | 2026-11-16 | - | [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.326) |
+| Claude Code | v2.1.332 | 2026-11-25 | - | [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) |
+| Claude Code | v2.1.331 | 2026-11-23 | - | [Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.331) |
 
 ### Agents & Frameworks
 
 | Projet | Version | Date | Breaking | Lien |
 |--------|---------|------|----------|------|
-| Vercel AI SDK | ai@6.0.336 | 2026-11-22 | - | [Release](https://github.com/vercel/ai/releases/tag/ai%406.0.336) |
-| Vercel AI SDK | @ai-sdk/vue@3.0.336 | 2026-11-22 | - | [Release](https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.336) |
-| Vercel AI SDK | @ai-sdk/svelte@4.0.336 | 2026-11-22 | - | [Release](https://github.com/vercel/ai/releases/tag/%40ai-sdk/svelte%404.0.336) |
-| Vercel AI SDK | @ai-sdk/rsc@2.0.336 | 2026-11-22 | - | [Release](https://github.com/vercel/ai/releases/tag/%40ai-sdk/rsc%402.0.336) |
-| Vercel AI SDK | @ai-sdk/react@4.0.184 | 2026-11-22 | - | [Release](https://github.com/vercel/ai/releases/tag/%40ai-sdk/react%404.0.184) |
-| LangGraph | 1.2.24 | 2026-11-20 | - | [Release](https://github.com/langchain-ai/langgraph/releases/tag/1.2.24) |
-| LangGraph | 1.2.23 | 2026-11-19 | - | [Release](https://github.com/langchain-ai/langgraph/releases/tag/1.2.23) |
-| LangGraph | prebuilt==1.1.3 | 2026-11-19 | - | [Release](https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.1.3) |
-| CrewAI | 1.15.44 | 2026-11-19 | - | [Release](https://github.com/crewAIInc/crewAI/releases/tag/1.15.44) |
-| CrewAI | 1.15.43 | 2026-11-19 | - | [Release](https://github.com/crewAIInc/crewAI/releases/tag/1.15.43) |
-| CrewAI | 1.15.42 | 2026-11-18 | - | [Release](https://github.com/crewAIInc/crewAI/releases/tag/1.15.42) |
-| OpenAI Agents SDK | v1.0.0-alpha.1 | 2026-11-20 | - | [Release](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1) |
-| OpenAI Agents SDK | v0.25.0 | 2026-11-18 | - | [Release](https://github.com/openai/openai-agents-python/releases/tag/v0.25.0) |
-| OpenAI Agents SDK | v0.24.0-alpha.8 | 2026-11-16 | - | [Release](https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8) |
-| Google ADK | v2.15.0 | 2026-11-19 | - | [Release](https://github.com/google/adk-python/releases/tag/v2.15.0) |
+| Vercel AI SDK | ai@7.0.185 | 2026-11-30 | - | [Release](https://github.com/vercel/ai/releases/tag/ai%407.0.185) |
+| Vercel AI SDK | @ai-sdk/zai@3.0.60 | 2026-11-30 | - | [Release](https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.60) |
+| Vercel AI SDK | @ai-sdk/xai@5.0.53 | 2026-11-30 | - | [Release](https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.53) |
+| Vercel AI SDK | @ai-sdk/workflow@2.0.117 | 2026-11-30 | - | [Release](https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.117) |
+| Vercel AI SDK | @ai-sdk/workflow-harness@1.0.197 | 2026-11-30 | - | [Release](https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harness%401.0.197) |
+| LangGraph | cli==0.4.44 | 2026-11-25 | - | [Release](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44) |
+| CrewAI | 1.15.45 | 2026-11-24 | - | [Release](https://github.com/crewAIInc/crewAI/releases/tag/1.15.45) |
+| OpenAI Agents SDK | v0.26.0 | 2026-11-24 | - | [Release](https://github.com/openai/openai-agents-python/releases/tag/v0.26.0) |
+| OpenAI Agents SDK | v1.0.0-alpha.2 | 2026-11-23 | - | [Release](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2) |
+| Google ADK | v2.15.1 | 2026-11-25 | - | [Release](https://github.com/google/adk-python/releases/tag/v2.15.1) |
 
 ### Dev Tools
 
 | Projet | Version | Date | Breaking | Lien |
 |--------|---------|------|----------|------|
-| Node.js | v27.0.0-alpha.0.1.1 | 2026-11-17 | - | [Release](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.1) |
-| Next.js | v16.5.0-canary.61 | 2026-11-22 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.61) |
-| Next.js | v16.5.0-canary.60 | 2026-11-21 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.60) |
-| Next.js | v16.5.0-canary.59 | 2026-11-20 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.59) |
-| Next.js | v16.5.0-canary.58 | 2026-11-20 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.58) |
-| Next.js | v16.5.0-canary.57 | 2026-11-19 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.57) |
-| Prisma | v8.0.0-rc.24 | 2026-11-16 | - | [Release](https://github.com/prisma/orm/releases/tag/v8.0.0-rc.24) |
-| Vitest | v5.1.1 | 2026-11-17 | - | [Release](https://github.com/vitest-dev/vitest/releases/tag/v5.1.1) |
-| pnpm | v12.23.0 | 2026-11-22 | - | [Release](https://github.com/pnpm/pnpm/releases/tag/v12.23.0) |
-| pnpm | v11.29.0 | 2026-11-22 | - | [Release](https://github.com/pnpm/pnpm/releases/tag/v11.29.0) |
-| pnpm | pnpr@0.1.0-alpha.22 | 2026-11-22 | - | [Release](https://github.com/pnpm/pnpm/releases/tag/pnpr%400.1.0-alpha.22) |
-| pnpm | v12.22.0 | 2026-11-17 | - | [Release](https://github.com/pnpm/pnpm/releases/tag/v12.22.0) |
-| pnpm | v11.28.13 | 2026-11-17 | - | [Release](https://github.com/pnpm/pnpm/releases/tag/v11.28.13) |
+| Node.js | v27.0.0-alpha.0.2.0 | 2026-11-26 | - | [Release](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0) |
+| Next.js | v16.5.0-canary.73 | 2026-11-29 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.73) |
+| Next.js | v16.5.0-rc.0 | 2026-11-28 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0) |
+| Next.js | v16.5.0-canary.72 | 2026-11-28 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.72) |
+| Next.js | v16.5.0-canary.71 | 2026-11-28 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.71) |
+| Next.js | v16.5.0-canary.70 | 2026-11-27 | - | [Release](https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.70) |
+| Prisma | v8.0.0-rc.25 | 2026-11-23 | - | [Release](https://github.com/prisma/orm/releases/tag/v8.0.0-rc.25) |
+| Vitest | v5.1.2 | 2026-11-25 | - | [Release](https://github.com/vitest-dev/vitest/releases/tag/v5.1.2) |
+| pnpm | v12.25.1 | 2026-11-29 | - | [Release](https://github.com/pnpm/pnpm/releases/tag/v12.25.1) |
+| pnpm | v12.25.0 | 2026-11-29 | - | [Release](https://github.com/pnpm/pnpm/releases/tag/v12.25.0) |
+| pnpm | v12.24.0 | 2026-11-26 | - | [Release](https://github.com/pnpm/pnpm/releases/tag/v12.24.0) |
+| ESLint | v10.16.0 | 2026-11-27 | - | [Release](https://github.com/eslint/eslint/releases/tag/v10.16.0) |
 
 ### DevOps Tools
 
 | Projet | Version | Date | Breaking | Lien |
 |--------|---------|------|----------|------|
-| Renovate | 44.257.9 | 2026-11-21 | - | [Release](https://github.com/renovatebot/renovate/releases/tag/44.257.9) |
-| Renovate | 44.257.8 | 2026-11-21 | - | [Release](https://github.com/renovatebot/renovate/releases/tag/44.257.8) |
-| Renovate | 44.257.7 | 2026-11-21 | - | [Release](https://github.com/renovatebot/renovate/releases/tag/44.257.7) |
-| Renovate | 44.257.6 | 2026-11-21 | - | [Release](https://github.com/renovatebot/renovate/releases/tag/44.257.6) |
-| Renovate | 44.257.5 | 2026-11-20 | - | [Release](https://github.com/renovatebot/renovate/releases/tag/44.257.5) |
-| Semgrep | v1.186.0 | 2026-11-18 | - | [Release](https://github.com/semgrep/semgrep/releases/tag/v1.186.0) |
-| semantic-release | v26.0.2-beta.1 | 2026-11-20 | - | [Release](https://github.com/semantic-release/semantic-release/releases/tag/v26.0.2-beta.1) |
-| semantic-release | v26.0.1 | 2026-11-16 | - | [Release](https://github.com/semantic-release/semantic-release/releases/tag/v26.0.1) |
-| semantic-release | v26.0.0 | 2026-11-16 | - | [Release](https://github.com/semantic-release/semantic-release/releases/tag/v26.0.0) |
-| Knip | knip@6.48.0 | 2026-11-22 | - | [Release](https://github.com/webpro-nl/knip/releases/tag/knip%406.48.0) |
-| Knip | knip@6.47.0 | 2026-11-20 | - | [Release](https://github.com/webpro-nl/knip/releases/tag/knip%406.47.0) |
-| Knip | knip@6.46.1 | 2026-11-18 | - | [Release](https://github.com/webpro-nl/knip/releases/tag/knip%406.46.1) |
-| Knip | knip@6.46.0 | 2026-11-18 | - | [Release](https://github.com/webpro-nl/knip/releases/tag/knip%406.46.0) |
+| Renovate | 45.4.0 | 2026-11-28 | - | [Release](https://github.com/renovatebot/renovate/releases/tag/45.4.0) |
+| Renovate | 45.3.3 | 2026-11-28 | - | [Release](https://github.com/renovatebot/renovate/releases/tag/45.3.3) |
+| Renovate | 46.0.0-next.1 | 2026-11-27 | **OUI** | [Release](https://github.com/renovatebot/renovate/releases/tag/46.0.0-next.1) |
+| Renovate | 45.3.2 | 2026-11-27 | - | [Release](https://github.com/renovatebot/renovate/releases/tag/45.3.2) |
+| Renovate | 45.3.1 | 2026-11-27 | - | [Release](https://github.com/renovatebot/renovate/releases/tag/45.3.1) |
+| Semgrep | v1.187.0 | 2026-11-24 | - | [Release](https://github.com/semgrep/semgrep/releases/tag/v1.187.0) |
+| Knip | knip@6.49.0 | 2026-11-27 | - | [Release](https://github.com/webpro-nl/knip/releases/tag/knip%406.49.0) |
 
 ---
 
 ### Synthese IA
 
-Bonjour l'équipe,
+Bonjour,
 
-Voici une synthèse des mises à jour détectées cette semaine, analysée sous l'angle de notre stack TypeScript/Node.js/React et de nos pratiques DevOps.
+En tant qu'expert DevOps et développeur senior, j'ai analysé les mises à jour de cette semaine. Voici une synthèse et des recommandations pour notre stack.
 
-## Synthèse des Mises à Jour Hebdomadaires
+---
 
-### Résumé
-Cette semaine est marquée par une effervescence significative dans l'écosystème de l'intelligence artificielle, avec de nombreuses mises à jour pour les modèles Claude et divers SDK d'agents (Vercel AI SDK, LangGraph, CrewAI, OpenAI, Google ADK), signalant une maturation rapide des outils d'intégration. Parallèlement, notre stack JavaScript/TypeScript continue d'évoluer avec des versions canary de Next.js, un Release Candidate majeur pour Prisma v8, et une nouvelle version majeure pour `semantic-release`. Enfin, les outils DevOps comme Renovate, Semgrep et Knip reçoivent des mises à jour continues, assurant une amélioration constante de nos pipelines et de la qualité de code.
+### Synthèse des Tendances
+
+Cette semaine est marquée par une effervescence notable dans l'écosystème des agents et frameworks d'IA, avec de nombreuses mises à jour non-breaking de SDK majeurs comme Vercel AI, OpenAI et Google ADK, signalant une innovation rapide dans ce domaine. Parallèlement, l'écosystème JavaScript/TypeScript voit des avancées significatives avec Next.js 16.5.0 et Prisma 8.0.0 qui approchent de leurs versions stables, promettant des évolutions importantes pour nos applications. Enfin, les outils de développement et DevOps continuent d'évoluer, avec des mises à jour régulières et l'anticipation d'un breaking change pour Renovate 46.
+
+---
 
 ### Impact pour notre stack (TypeScript, Next.js, Fastify, Prisma, Vitest, Playwright, GitHub Actions)
 
 #### Mises à jour directement pertinentes :
 
-*   **Intelligence Artificielle & Frontend (TypeScript/React/Next.js):**
-    *   **Vercel AI SDK (ai@6.0.336, @ai-sdk/react@4.0.184, etc.):** Ces mises à jour sont directement pertinentes si nous utilisons ou prévoyons d'utiliser le SDK de Vercel pour intégrer des fonctionnalités d'IA dans nos applications React/Next.js. Elles indiquent une évolution constante de l'intégration des LLMs dans le frontend.
-    *   **Claude Code v2.1.326-330:** Si nous utilisons les modèles Claude via des APIs, ces mises à jour, bien que "non-breaking", peuvent apporter des améliorations de performance ou de capacités.
-*   **Développement Core (TypeScript/Node.js/Next.js/Prisma/Vitest):**
-    *   **Next.js v16.5.0-canary.X:** Plusieurs versions canary indiquent un développement actif vers une nouvelle version mineure ou majeure. Il est crucial de surveiller ces mises à jour pour anticiper les nouvelles fonctionnalités et les éventuels changements.
-    *   **Prisma v8.0.0-rc.24:** C'est une mise à jour *très importante*. Un Release Candidate pour une version majeure (v8) signifie que des changements potentiellement breaking sont à prévoir par rapport à v7. Cela impacte directement notre couche de base de données.
-    *   **Node.js v27.0.0-alpha.0.1.1:** Une version alpha de Node.js 27 est en cours de développement. Bien que non destinée à la production, elle est pertinente pour surveiller l'évolution du runtime et anticiper les futures compatibilités.
-    *   **Vitest v5.1.1:** Une mise à jour mineure pour notre framework de tests unitaires, généralement sûre à appliquer.
-    *   **pnpm v11.28.13 - v12.23.0:** Mises à jour de notre gestionnaire de paquets, qui peuvent apporter des améliorations de performance ou des corrections de bugs.
-*   **Outils DevOps (GitHub Actions):**
-    *   **semantic-release v26.0.0, v26.0.1, v26.0.2-beta.1:** Une nouvelle version *majeure* de `semantic-release` est sortie. Cela impacte directement nos pipelines de CI/CD pour la gestion des versions et des releases.
-    *   **Renovate 44.257.5-9:** Mises à jour continues de notre outil de gestion des dépendances, assurant une meilleure détection et proposition de mises à jour.
-    *   **Semgrep v1.186.0:** Mise à jour de notre outil d'analyse statique de code, potentiellement avec de nouvelles règles ou améliorations de performance.
-    *   **Knip knip@6.46.0-48.0:** Mises à jour pour notre outil d'analyse des dépendances inutilisées, contribuant à la propreté de notre codebase.
+*   **Next.js v16.5.0-rc.0 (et canaries)** : Très pertinent. La version 16.5.0 est en Release Candidate, ce qui signifie qu'une version stable est imminente. Cela apportera probablement des améliorations de performance, de nouvelles fonctionnalités et des corrections de bugs pour nos applications React/Next.js.
+*   **Prisma v8.0.0-rc.25** : Très pertinent. Prisma 8.0.0 est en Release Candidate. C'est une mise à jour majeure pour notre ORM, qui pourrait introduire de nouvelles fonctionnalités pour la gestion de base de données et potentiellement des optimisations.
+*   **Vitest v5.1.2** : Pertinent. Notre framework de test bénéficie d'une mise à jour mineure, probablement avec des corrections de bugs ou des améliorations de performance.
+*   **pnpm v12.25.1, v12.25.0, v12.24.0** : Pertinent. Notre gestionnaire de paquets reçoit des mises à jour mineures, améliorant potentiellement la fiabilité et la performance.
+*   **ESLint v10.16.0** : Pertinent. Des mises à jour mineures pour notre linter, pouvant inclure de nouvelles règles ou des corrections.
+*   **Renovate 45.x** : Pertinent si nous utilisons Renovate pour la gestion des dépendances dans nos GitHub Actions. Ces versions sont non-breaking et apportent des améliorations continues.
+*   **Semgrep v1.187.0 & Knip knip@6.49.0** : Pertinent si nous utilisons ces outils pour l'analyse statique et la détection de code mort. Des mises à jour mineures qui améliorent leur efficacité.
+*   **Vercel AI SDK (@ai-sdk/*)** : Pertinent si nous intégrons des fonctionnalités d'IA via Vercel. De nombreuses mises à jour non-breaking indiquent un développement actif et des améliorations continues.
+*   **OpenAI Agents SDK v0.26.0 et v1.0.0-alpha.2** : Pertinent si nous utilisons les agents OpenAI. La version alpha de la v1.0.0 suggère des évolutions significatives à venir.
 
 #### Breaking changes à anticiper :
 
-*   **Prisma v8.0.0-rc.24:** Étant un Release Candidate d'une version majeure, il est *fortement probable* que des breaking changes soient introduits par rapport à Prisma v7. Une revue approfondie des notes de version et des tests de régression seront indispensables.
-*   **semantic-release v26.0.0:** Une version majeure implique presque toujours des breaking changes dans la configuration ou l'API. Nos configurations de CI/CD utilisant `semantic-release` devront être vérifiées et potentiellement adaptées.
-*   **Node.js v27.0.0-alpha.0.1.1:** Bien que ce soit une alpha, la version majeure 27 de Node.js introduira inévitablement des breaking changes à terme. Il est trop tôt pour s'en préoccuper directement, mais à garder à l'œil pour la planification future.
-*   **Next.js v16.5.0-canary.X:** Les versions canary peuvent parfois introduire des changements qui nécessitent des ajustements, même si les breaking changes majeurs sont généralement réservés aux versions stables.
+1.  **Prisma v8.0.0 (version stable)** : Bien que la RC soit listée comme non-breaking, un saut de version majeure (de 7 à 8) implique presque toujours des changements potentiellement cassants ou des étapes de migration spécifiques lors de la sortie de la version stable. Il faudra consulter attentivement le changelog officiel.
+2.  **Renovate 46.0.0-next.1** : Cette version est explicitement marquée comme `BREAKING`. Si nous prévoyons de passer à la version 46 de Renovate à l'avenir, nous devrons examiner les changements pour adapter notre configuration ou nos workflows GitHub Actions.
+3.  **Node.js v27.0.0-alpha.0.2.0** : Bien que très lointaine (alpha pour 2026), cette version majeure de Node.js *contiendra* inévitablement des breaking changes. C'est un signal à surveiller sur le long terme.
+
+---
 
 ### Recommandations
 
-1.  **Priorité Élevée - Préparer la migration Prisma v8:** Commencer dès maintenant à consulter les notes de version de Prisma v8 (même en RC) pour identifier les breaking changes. Planifier un environnement de test dédié pour évaluer l'impact et la migration de nos schémas et requêtes.
-2.  **Priorité Élevée - Mettre à jour et tester `semantic-release v26`:** Examiner attentivement le changelog de `semantic-release v26.0.0`. Mettre à jour nos configurations de CI/CD dans un environnement de staging ou une branche dédiée et valider que le processus de release fonctionne correctement.
-3.  **Priorité Moyenne - Mettre à jour et tester Vercel AI SDK et Vitest:** Procéder à la mise à jour de ces packages. Pour le Vercel AI SDK, s'assurer que nos intégrations d'IA existantes fonctionnent toujours. Pour Vitest, vérifier la bonne exécution de nos suites de tests.
-4.  **Priorité Moyenne - Surveiller Next.js v16.5.0-canary.X:** Garder un œil sur les changelogs des versions canary de Next.js. Si des fonctionnalités spécifiques sont intéressantes ou si des problèmes sont signalés, envisager des tests exploratoires dans une branche de développement.
-5.  **Priorité Basse - Mettre à jour les outils DevOps (Renovate, Semgrep, Knip, pnpm):** Laisser Renovate proposer ces mises à jour. Valider leur intégration dans nos pipelines de CI/CD pour s'assurer qu'elles n'introduisent pas de régressions ou de comportements inattendus.
+1.  **Priorité Haute: Préparer la mise à jour Next.js 16.5.0 et Prisma 8.0.0.**
+    *   **Action :** Surveiller la sortie des versions stables de Next.js 16.5.0 et Prisma 8.0.0. Dès leur disponibilité, lire attentivement les changelogs pour identifier les nouvelles fonctionnalités et les éventuels breaking changes. Planifier des tests de régression approfondis dans un environnement de staging avant le déploiement en production. Pour Prisma 8, anticiper d'éventuelles migrations de schéma ou ajustements de code.
+    *   **Impact :** Stabilité de l'application, nouvelles fonctionnalités, performances améliorées, sécurité.
 
-Ces actions nous permettront de rester à jour avec les dernières technologies, d'anticiper les changements majeurs et de maintenir la robustesse de notre stack.
+2.  **Priorité Moyenne: Mettre à jour les outils de développement et de CI/CD.**
+    *   **Action :** Procéder aux mises à jour des versions non-breaking de Vitest, ESLint, pnpm, Semgrep, Knip et Renovate (versions 45.x). Ces mises à jour peuvent être intégrées dans nos pipelines de CI/CD via Renovate lui-même ou manuellement.
+    *   **Impact :** Améliorations de performance des tests et du build, corrections de bugs, nouvelles règles de linting/analyse de code, meilleure gestion des dépendances.
+
+3.  **Priorité Moyenne: Évaluer l'impact des SDK d'IA.**
+    *   **Action :** Si notre stack intègre des fonctionnalités d'IA, examiner les changelogs des SDK Vercel AI, OpenAI Agents et Google ADK
 
 ---
-*Auto-generated by DevOps-Factory Weekly Veille (2026-11-23T00:32:09.008Z)*
+*Auto-generated by DevOps-Factory Weekly Veille (2026-11-30T01:42:18.885Z)*

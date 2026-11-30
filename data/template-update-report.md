@@ -1,6 +1,6 @@
 ## Template Update Report
 
-> Based on veille from 2026-11-23
+> Based on veille from 2026-11-30
 
 ### All templates are up to date
 
