@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "repos": [
     {
       "name": "Zentra",
@@ -11,13 +11,13 @@
       "sastErrors": 3,
       "criticalDeps": 5,
       "highDeps": 91,
-      "duplicationPct": 6.13,
+      "duplicationPct": 6.12,
       "coveragePct": null,
       "reasons": [
         "1 secret(s) exposé(s)",
         "5 dépendance(s) CRITICAL",
         "3 erreur(s) SAST",
-        "duplication 6.13%"
+        "duplication 6.12%"
       ]
     },
     {
@@ -67,13 +67,13 @@
       "sastErrors": 1,
       "criticalDeps": 6,
       "highDeps": 47,
-      "duplicationPct": 12.99,
+      "duplicationPct": 12.96,
       "coveragePct": null,
       "reasons": [
         "6 secret(s) exposé(s)",
         "6 dépendance(s) CRITICAL",
         "1 erreur(s) SAST",
-        "duplication 12.99%"
+        "duplication 12.96%"
       ]
     },
     {
@@ -130,25 +130,6 @@
       ]
     },
     {
-      "name": "LB2I-Fiscal-Manager",
-      "repo": "thonyAGP/LB2I-Fiscal-Manager",
-      "risk": 160,
-      "scorecard": 1,
-      "grade": "F",
-      "secrets": 2,
-      "sastErrors": 9,
-      "criticalDeps": 1,
-      "highDeps": 17,
-      "duplicationPct": 4.21,
-      "coveragePct": 70.35,
-      "reasons": [
-        "2 secret(s) exposé(s)",
-        "1 dépendance(s) CRITICAL",
-        "9 erreur(s) SAST",
-        "duplication 4.21%"
-      ]
-    },
-    {
       "name": "Site_1970_Plomberie",
       "repo": "thonyAGP/Site_1970_Plomberie",
       "risk": 150,
@@ -183,6 +164,24 @@
       ]
     },
     {
+      "name": "LB2I-Fiscal-Manager",
+      "repo": "thonyAGP/LB2I-Fiscal-Manager",
+      "risk": 145,
+      "scorecard": 3,
+      "grade": "F",
+      "secrets": 2,
+      "sastErrors": 9,
+      "criticalDeps": 0,
+      "highDeps": 16,
+      "duplicationPct": 4.12,
+      "coveragePct": 70.35,
+      "reasons": [
+        "2 secret(s) exposé(s)",
+        "9 erreur(s) SAST",
+        "duplication 4.12%"
+      ]
+    },
+    {
       "name": "CasaSync",
       "repo": "thonyAGP/CasaSync",
       "risk": 100,
@@ -210,7 +209,7 @@
       "sastErrors": 7,
       "criticalDeps": 0,
       "highDeps": 3,
-      "duplicationPct": 2.88,
+      "duplicationPct": 2.97,
       "coveragePct": null,
       "reasons": [
         "5 secret(s) exposé(s)",
@@ -227,7 +226,7 @@
       "sastErrors": 7,
       "criticalDeps": 0,
       "highDeps": 3,
-      "duplicationPct": 2.88,
+      "duplicationPct": 2.97,
       "coveragePct": null,
       "reasons": [
         "5 secret(s) exposé(s)",
@@ -354,6 +353,22 @@
       ]
     },
     {
+      "name": "Lanceur_Claude",
+      "repo": "thonyAGP/claude-launcher",
+      "risk": 5,
+      "scorecard": 8,
+      "grade": "B",
+      "secrets": 0,
+      "sastErrors": 1,
+      "criticalDeps": 0,
+      "highDeps": 0,
+      "duplicationPct": 0.3,
+      "coveragePct": null,
+      "reasons": [
+        "1 erreur(s) SAST"
+      ]
+    },
+    {
       "name": "FincaScout",
       "repo": "thonyAGP/FincaScout",
       "risk": 5,
@@ -467,13 +482,13 @@
     }
   ],
   "summary": {
-    "avgScorecard": 6.1,
-    "totalRisk": 3585,
+    "avgScorecard": 6.2,
+    "totalRisk": 3575,
     "reposWithSecrets": 8,
     "reposOverDuplication": 25,
     "gradeDistribution": {
       "A": 5,
-      "B": 2,
+      "B": 3,
       "C": 2,
       "D": 2,
       "F": 16
