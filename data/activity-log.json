@@ -2,288 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "timestamp": "2026-11-24T17:28:52.563Z",
-      "source": "build-dashboard",
-      "action": "security-posture",
-      "details": "Avg score: 35/100, 23 critical issues",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T17:28:53.114Z",
-      "source": "security-registry",
-      "action": "registry-updated",
-      "details": "avg 6.1/10, 3585 risk pts, +0/-0",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T17:30:41.391Z",
-      "source": "build-dashboard",
-      "action": "template-drift",
-      "details": "Drift: 10%, 19 drifted templates",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T17:32:10.814Z",
-      "source": "build-dashboard",
-      "action": "dora-metrics",
-      "details": "DORA: high, deploy 0/wk, lead 22.2h, MTTR 9.2h",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T17:32:33.818Z",
-      "source": "build-dashboard",
-      "action": "cost-monitor",
-      "details": "CI cost: 44168min total, 262min wasted, ~$337.34/mo",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T17:34:41.332Z",
-      "source": "build-dashboard",
-      "action": "compliance-report",
-      "details": "Compliance: avg 30/100, branch protection 0/23, CI 22/23, review coverage 0%",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T17:34:41.927Z",
-      "source": "scan-and-configure",
-      "action": "recommendations-generated",
-      "details": "237 recommendations across 37 repos (3 critical, 175 high)",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T17:35:37.490Z",
-      "source": "build-dashboard",
-      "action": "dashboard-built",
-      "details": "36 projects, avg health 58",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T18:29:51.059Z",
-      "source": "ci-health-check",
-      "action": "ci-failure-detected",
-      "target": "ClubMedRoomAssignment",
-      "details": "CI failure: CI on main",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T18:29:53.106Z",
-      "source": "ci-health-check",
-      "action": "ci-failure-detected",
-      "target": "LB2I-Fiscal-Manager",
-      "details": "CI failure: CI on main",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T18:29:53.108Z",
-      "source": "ci-health-check",
-      "action": "check-complete",
-      "details": "7/10 passing, 2 failing. Issues: 2 created, 0 closed",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T19:27:40.850Z",
-      "source": "quality-score",
-      "action": "quality-complete",
-      "details": "Avg 35/100, 0 excellent, 25 needs work, 0 drops, 0 improvements",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T19:57:32.522Z",
-      "source": "build-dashboard",
-      "action": "security-posture",
-      "details": "Avg score: 35/100, 23 critical issues",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T19:57:33.255Z",
-      "source": "security-registry",
-      "action": "registry-updated",
-      "details": "avg 6.1/10, 3585 risk pts, +0/-0",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T19:59:24.359Z",
-      "source": "build-dashboard",
-      "action": "template-drift",
-      "details": "Drift: 10%, 19 drifted templates",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T20:00:50.847Z",
-      "source": "build-dashboard",
-      "action": "dora-metrics",
-      "details": "DORA: high, deploy 0/wk, lead 22.2h, MTTR 9.2h",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T20:01:16.142Z",
-      "source": "build-dashboard",
-      "action": "cost-monitor",
-      "details": "CI cost: 44163min total, 262min wasted, ~$337.3/mo",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T20:03:22.200Z",
-      "source": "build-dashboard",
-      "action": "compliance-report",
-      "details": "Compliance: avg 30/100, branch protection 0/23, CI 22/23, review coverage 0%",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T20:03:22.945Z",
-      "source": "scan-and-configure",
-      "action": "recommendations-generated",
-      "details": "237 recommendations across 37 repos (3 critical, 175 high)",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T20:04:09.557Z",
-      "source": "build-dashboard",
-      "action": "dashboard-built",
-      "details": "36 projects, avg health 58",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T21:37:37.179Z",
-      "source": "scan-and-configure",
-      "action": "scan-complete",
-      "details": "Scanned 37 repos (23 active)",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T21:37:57.659Z",
-      "source": "outcome-registry",
-      "action": "pattern-degrade",
-      "details": "prettier-format-error: 0.2 -> 0.2 (1/5, 20.0%)",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T21:37:57.660Z",
-      "source": "scan-and-configure",
-      "action": "outcome-registry",
-      "details": "Registry updated: 53 outcomes (23 merged, 9 closed, 21 open). 1 new in last 7d. 0 confidence scores adjusted. 0 repo(s) promoted.",
-      "status": "info"
-    },
-    {
-      "timestamp": "2026-11-24T21:44:09.705Z",
-      "source": "build-dashboard",
-      "action": "security-posture",
-      "details": "Avg score: 35/100, 23 critical issues",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T21:44:10.227Z",
-      "source": "security-registry",
-      "action": "registry-updated",
-      "details": "avg 6.1/10, 3585 risk pts, +0/-0",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T21:45:42.560Z",
-      "source": "build-dashboard",
-      "action": "template-drift",
-      "details": "Drift: 10%, 19 drifted templates",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T21:46:56.370Z",
-      "source": "build-dashboard",
-      "action": "dora-metrics",
-      "details": "DORA: high, deploy 0/wk, lead 22.2h, MTTR 9.8h",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T21:47:17.438Z",
-      "source": "build-dashboard",
-      "action": "cost-monitor",
-      "details": "CI cost: 44153min total, 252min wasted, ~$337.22/mo",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T21:49:03.401Z",
-      "source": "build-dashboard",
-      "action": "compliance-report",
-      "details": "Compliance: avg 30/100, branch protection 0/23, CI 22/23, review coverage 0%",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T21:49:03.879Z",
-      "source": "scan-and-configure",
-      "action": "recommendations-generated",
-      "details": "237 recommendations across 37 repos (3 critical, 175 high)",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-24T21:49:45.381Z",
-      "source": "build-dashboard",
-      "action": "dashboard-built",
-      "details": "36 projects, avg health 58",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T22:39:59.752Z",
-      "source": "factory-watchdog",
-      "action": "workflow-failure",
-      "target": "Auto-Generate Tests",
-      "details": "Total failure detected",
-      "status": "error"
-    },
-    {
-      "timestamp": "2026-11-24T22:40:05.666Z",
-      "source": "factory-watchdog",
-      "action": "workflow-partial-failure",
-      "target": "CI Health Check",
-      "details": "Partial failure detected: gh: not found",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T22:40:24.345Z",
-      "source": "factory-watchdog",
-      "action": "workflow-partial-failure",
-      "target": "Redeploy Templates",
-      "details": "Partial failure detected: Failed to create PR",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T22:40:32.591Z",
-      "source": "factory-watchdog",
-      "action": "workflow-failure",
-      "target": "Supply Chain Security",
-      "details": "Total failure detected",
-      "status": "error"
-    },
-    {
-      "timestamp": "2026-11-24T22:40:36.424Z",
-      "source": "factory-watchdog",
-      "action": "workflow-partial-failure",
-      "target": "Weekly Veille",
-      "details": "Partial failure detected: GEMINI_API_KEY",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-24T22:40:36.426Z",
-      "source": "factory-watchdog",
-      "action": "workflow-stale",
-      "target": "CI Health Check",
-      "details": "Workflow stale (informational patterns only)",
-      "status": "info"
-    },
-    {
-      "timestamp": "2026-11-24T22:40:36.427Z",
-      "source": "factory-watchdog",
-      "action": "workflow-stale",
-      "target": "Weekly Veille",
-      "details": "Workflow stale (informational patterns only)",
-      "status": "info"
-    },
-    {
-      "timestamp": "2026-11-24T22:40:36.428Z",
-      "source": "factory-watchdog",
-      "action": "watchdog-complete",
-      "details": "25/30 passing. 2 failures, 3 partial. 0 self-heals",
-      "status": "error"
-    },
-    {
       "timestamp": "2026-11-25T02:52:05.628Z",
       "source": "ci-health-check",
       "action": "ci-failure-detected",
@@ -2958,6 +2676,62 @@
       "source": "ci-health-check",
       "action": "check-complete",
       "details": "8/10 passing, 1 failing. Issues: 1 created, 0 closed",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-02T01:15:23.945Z",
+      "source": "build-dashboard",
+      "action": "security-posture",
+      "details": "Avg score: 35/100, 23 critical issues",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-02T01:15:24.489Z",
+      "source": "security-registry",
+      "action": "registry-updated",
+      "details": "avg 6.2/10, 3575 risk pts, +0/-0",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-02T01:17:17.061Z",
+      "source": "build-dashboard",
+      "action": "template-drift",
+      "details": "Drift: 10%, 19 drifted templates",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-02T01:18:43.831Z",
+      "source": "build-dashboard",
+      "action": "dora-metrics",
+      "details": "DORA: high, deploy 0/wk, lead 24.5h, MTTR 8.7h",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-02T01:19:09.723Z",
+      "source": "build-dashboard",
+      "action": "cost-monitor",
+      "details": "CI cost: 44359min total, 288min wasted, ~$338.87/mo",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-02T01:21:23.853Z",
+      "source": "build-dashboard",
+      "action": "compliance-report",
+      "details": "Compliance: avg 30/100, branch protection 0/23, CI 22/23, review coverage 0%",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-02T01:21:24.418Z",
+      "source": "scan-and-configure",
+      "action": "recommendations-generated",
+      "details": "237 recommendations across 37 repos (3 critical, 174 high)",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-02T01:22:18.670Z",
+      "source": "build-dashboard",
+      "action": "dashboard-built",
+      "details": "36 projects, avg health 58",
       "status": "warning"
     }
   ]
