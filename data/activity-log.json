@@ -2537,6 +2537,69 @@
       "action": "dashboard-built",
       "details": "36 projects, avg health 58",
       "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-03T15:11:29.148Z",
+      "source": "factory-watchdog",
+      "action": "workflow-failure",
+      "target": "Auto-Generate Tests",
+      "details": "Total failure detected",
+      "status": "error"
+    },
+    {
+      "timestamp": "2026-12-03T15:11:35.807Z",
+      "source": "factory-watchdog",
+      "action": "workflow-partial-failure",
+      "target": "CI Health Check",
+      "details": "Partial failure detected: gh: not found",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-03T15:11:56.151Z",
+      "source": "factory-watchdog",
+      "action": "workflow-partial-failure",
+      "target": "Redeploy Templates",
+      "details": "Partial failure detected: Failed to create PR",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-03T15:12:10.764Z",
+      "source": "factory-watchdog",
+      "action": "workflow-failure",
+      "target": "Supply Chain Security",
+      "details": "Total failure detected",
+      "status": "error"
+    },
+    {
+      "timestamp": "2026-12-03T15:12:15.746Z",
+      "source": "factory-watchdog",
+      "action": "workflow-partial-failure",
+      "target": "Weekly Veille",
+      "details": "Partial failure detected: GEMINI_API_KEY",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-03T15:12:15.747Z",
+      "source": "factory-watchdog",
+      "action": "workflow-stale",
+      "target": "CI Health Check",
+      "details": "Workflow stale (informational patterns only)",
+      "status": "info"
+    },
+    {
+      "timestamp": "2026-12-03T15:12:15.748Z",
+      "source": "factory-watchdog",
+      "action": "workflow-stale",
+      "target": "Weekly Veille",
+      "details": "Workflow stale (informational patterns only)",
+      "status": "info"
+    },
+    {
+      "timestamp": "2026-12-03T15:12:15.749Z",
+      "source": "factory-watchdog",
+      "action": "watchdog-complete",
+      "details": "25/30 passing. 2 failures, 3 partial. 0 self-heals",
+      "status": "error"
     }
   ]
 }
