@@ -1,6 +1,6 @@
 ## Dependency Intelligence Report
 
-> Generated: 2026-11-25T19:01:25.026Z
+> Generated: 2026-12-03T11:04:20.673Z
 
 ### Security Vulnerabilities
 
@@ -25,11 +25,11 @@ No open Dependabot alerts found.
 | Zentra | 45 | 0 | nextjs |
 | LB2I-Fiscal-Manager | 59 | 0 | nextjs |
 | patrimo | 15 | 0 | node |
-| Boxmail_cleaning | 20 | 0 | node |
+| Boxmail_cleaning | 23 | 0 | node |
 | jira-tickets | 1 | 0 | node |
 | FincaScout | 6 | 0 | node |
 | patrimo | 15 | 0 | node |
-| Boxmail_cleaning | 20 | 0 | node |
+| Boxmail_cleaning | 23 | 0 | node |
 | jira-tickets | 1 | 0 | node |
 | FincaScout | 6 | 0 | node |
 
