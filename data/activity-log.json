@@ -2,13 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "timestamp": "2026-11-27T18:01:49.236Z",
-      "source": "quality-score",
-      "action": "quality-complete",
-      "details": "Avg 35/100, 0 excellent, 25 needs work, 0 drops, 0 improvements",
-      "status": "success"
-    },
-    {
       "timestamp": "2026-11-27T20:23:12.110Z",
       "source": "scan-and-configure",
       "action": "scan-complete",
@@ -2450,6 +2443,27 @@
       "action": "check-complete",
       "details": "8/10 passing, 1 failing. Issues: 1 created, 0 closed",
       "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-04T19:58:06.935Z",
+      "source": "scan-and-configure",
+      "action": "scan-complete",
+      "details": "Scanned 37 repos (23 active)",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-04T19:58:25.293Z",
+      "source": "outcome-registry",
+      "action": "pattern-degrade",
+      "details": "prettier-format-error: 0.2 -> 0.2 (1/5, 20.0%)",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-04T19:58:25.295Z",
+      "source": "scan-and-configure",
+      "action": "outcome-registry",
+      "details": "Registry updated: 53 outcomes (23 merged, 9 closed, 21 open). 0 new in last 7d. 0 confidence scores adjusted. 0 repo(s) promoted.",
+      "status": "info"
     }
   ]
 }
