@@ -2,29 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "timestamp": "2026-11-27T23:05:12.857Z",
-      "source": "ci-health-check",
-      "action": "ci-failure-detected",
-      "target": "ClubMedRoomAssignment",
-      "details": "CI failure: CI on main",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-27T23:05:13.994Z",
-      "source": "ci-health-check",
-      "action": "ci-failure-detected",
-      "target": "LB2I-Fiscal-Manager",
-      "details": "CI failure: CI on main",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-27T23:05:13.995Z",
-      "source": "ci-health-check",
-      "action": "check-complete",
-      "details": "7/10 passing, 2 failing. Issues: 2 created, 0 closed",
-      "status": "warning"
-    },
-    {
       "timestamp": "2026-11-28T01:06:32.246Z",
       "source": "build-dashboard",
       "action": "security-posture",
@@ -2498,6 +2475,21 @@
       "source": "build-dashboard",
       "action": "dashboard-built",
       "details": "36 projects, avg health 58",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-05T00:24:42.430Z",
+      "source": "ci-health-check",
+      "action": "ci-failure-detected",
+      "target": "ClubMedRoomAssignment",
+      "details": "CI failure: CI on main",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-05T00:24:42.432Z",
+      "source": "ci-health-check",
+      "action": "check-complete",
+      "details": "8/10 passing, 1 failing. Issues: 1 created, 0 closed",
       "status": "warning"
     }
   ]
