@@ -2,99 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "timestamp": "2026-11-28T05:08:42.905Z",
-      "source": "outcome-registry",
-      "action": "pattern-degrade",
-      "details": "prettier-format-error: 0.2 -> 0.2 (1/5, 20.0%)",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-28T05:08:42.907Z",
-      "source": "scan-and-configure",
-      "action": "outcome-registry",
-      "details": "Registry updated: 53 outcomes (23 merged, 9 closed, 21 open). 1 new in last 7d. 0 confidence scores adjusted. 0 repo(s) promoted.",
-      "status": "info"
-    },
-    {
-      "timestamp": "2026-11-28T05:14:40.648Z",
-      "source": "build-dashboard",
-      "action": "security-posture",
-      "details": "Avg score: 35/100, 23 critical issues",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-28T05:14:41.389Z",
-      "source": "security-registry",
-      "action": "registry-updated",
-      "details": "avg 6.1/10, 3585 risk pts, +0/-0",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-28T05:15:58.819Z",
-      "source": "build-dashboard",
-      "action": "template-drift",
-      "details": "Drift: 10%, 19 drifted templates",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-28T05:17:02.178Z",
-      "source": "build-dashboard",
-      "action": "dora-metrics",
-      "details": "DORA: high, deploy 0/wk, lead 22.2h, MTTR 11.8h",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-28T05:17:20.201Z",
-      "source": "build-dashboard",
-      "action": "cost-monitor",
-      "details": "CI cost: 44030min total, 252min wasted, ~$336.24/mo",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-28T05:19:15.500Z",
-      "source": "build-dashboard",
-      "action": "compliance-report",
-      "details": "Compliance: avg 30/100, branch protection 0/23, CI 22/23, review coverage 0%",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-28T05:19:16.277Z",
-      "source": "scan-and-configure",
-      "action": "recommendations-generated",
-      "details": "237 recommendations across 37 repos (3 critical, 175 high)",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-28T05:19:51.067Z",
-      "source": "build-dashboard",
-      "action": "dashboard-built",
-      "details": "36 projects, avg health 58",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-28T05:40:54.936Z",
-      "source": "ci-health-check",
-      "action": "ci-failure-detected",
-      "target": "ClubMedRoomAssignment",
-      "details": "CI failure: CI on main",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-28T05:40:55.948Z",
-      "source": "ci-health-check",
-      "action": "ci-failure-detected",
-      "target": "LB2I-Fiscal-Manager",
-      "details": "CI failure: CI on main",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-28T05:40:55.950Z",
-      "source": "ci-health-check",
-      "action": "check-complete",
-      "details": "7/10 passing, 2 failing. Issues: 2 created, 0 closed",
-      "status": "warning"
-    },
-    {
       "timestamp": "2026-11-28T11:23:19.112Z",
       "source": "build-dashboard",
       "action": "security-posture",
@@ -2501,6 +2408,62 @@
     },
     {
       "timestamp": "2026-12-05T05:08:27.438Z",
+      "source": "build-dashboard",
+      "action": "dashboard-built",
+      "details": "36 projects, avg health 58",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-05T06:02:58.178Z",
+      "source": "build-dashboard",
+      "action": "security-posture",
+      "details": "Avg score: 35/100, 23 critical issues",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-05T06:02:58.904Z",
+      "source": "security-registry",
+      "action": "registry-updated",
+      "details": "avg 6.2/10, 3575 risk pts, +0/-0",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-05T06:03:58.215Z",
+      "source": "build-dashboard",
+      "action": "template-drift",
+      "details": "Drift: 10%, 19 drifted templates",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-05T06:04:54.331Z",
+      "source": "build-dashboard",
+      "action": "dora-metrics",
+      "details": "DORA: high, deploy 0/wk, lead 24.5h, MTTR 10.8h",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-05T06:05:12.337Z",
+      "source": "build-dashboard",
+      "action": "cost-monitor",
+      "details": "CI cost: 44313min total, 280min wasted, ~$338.5/mo",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-05T06:06:38.497Z",
+      "source": "build-dashboard",
+      "action": "compliance-report",
+      "details": "Compliance: avg 30/100, branch protection 0/23, CI 22/23, review coverage 0%",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-05T06:06:39.225Z",
+      "source": "scan-and-configure",
+      "action": "recommendations-generated",
+      "details": "237 recommendations across 37 repos (3 critical, 174 high)",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-05T06:07:11.287Z",
       "source": "build-dashboard",
       "action": "dashboard-built",
       "details": "36 projects, avg health 58",
