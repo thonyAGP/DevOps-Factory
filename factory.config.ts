@@ -514,6 +514,22 @@ export const KNOWN_PROJECTS: ProjectConfig[] = [
     vercel: false,
     healingState: 'discovered',
   },
+  {
+    name: 'Ecosystem-Agent',
+    repo: 'thonyAGP/Ecosystem-Agent',
+    hasCI: false,
+    stack: 'node',
+    hasQodo: false,
+    hasClaude: false,
+    hasSelfHealing: false,
+    hasHusky: false,
+    hasRenovate: false,
+    hasGitleaks: false,
+    hasLighthouse: false,
+    hasLinkChecker: false,
+    vercel: false,
+    healingState: 'discovered',
+  },
 ];
 
 export type NotifyEvent =
