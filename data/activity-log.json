@@ -2,62 +2,6 @@
   "version": 1,
   "entries": [
     {
-      "timestamp": "2026-11-30T04:51:52.717Z",
-      "source": "build-dashboard",
-      "action": "security-posture",
-      "details": "Avg score: 35/100, 23 critical issues",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-30T04:51:53.124Z",
-      "source": "security-registry",
-      "action": "registry-updated",
-      "details": "avg 6.1/10, 3585 risk pts, +0/-0",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-30T04:52:54.228Z",
-      "source": "build-dashboard",
-      "action": "template-drift",
-      "details": "Drift: 10%, 19 drifted templates",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-30T04:53:54.388Z",
-      "source": "build-dashboard",
-      "action": "dora-metrics",
-      "details": "DORA: high, deploy 0/wk, lead 24.5h, MTTR 10.8h",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-30T04:54:11.790Z",
-      "source": "build-dashboard",
-      "action": "cost-monitor",
-      "details": "CI cost: 44243min total, 283min wasted, ~$337.94/mo",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-30T04:55:31.863Z",
-      "source": "build-dashboard",
-      "action": "compliance-report",
-      "details": "Compliance: avg 30/100, branch protection 0/23, CI 22/23, review coverage 0%",
-      "status": "warning"
-    },
-    {
-      "timestamp": "2026-11-30T04:55:32.305Z",
-      "source": "scan-and-configure",
-      "action": "recommendations-generated",
-      "details": "237 recommendations across 37 repos (3 critical, 174 high)",
-      "status": "success"
-    },
-    {
-      "timestamp": "2026-11-30T04:56:05.243Z",
-      "source": "build-dashboard",
-      "action": "dashboard-built",
-      "details": "36 projects, avg health 57",
-      "status": "warning"
-    },
-    {
       "timestamp": "2026-11-30T10:50:39.104Z",
       "source": "ci-health-check",
       "action": "ci-failure-detected",
@@ -2432,6 +2376,62 @@
       "action": "outcome-registry",
       "details": "Registry updated: 53 outcomes (23 merged, 9 closed, 21 open). 0 new in last 7d. 0 confidence scores adjusted. 0 repo(s) promoted.",
       "status": "info"
+    },
+    {
+      "timestamp": "2026-12-07T04:56:01.359Z",
+      "source": "build-dashboard",
+      "action": "security-posture",
+      "details": "Avg score: 35/100, 24 critical issues",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-07T04:56:01.929Z",
+      "source": "security-registry",
+      "action": "registry-updated",
+      "details": "avg 6.2/10, 3575 risk pts, +0/-0",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-07T04:57:07.174Z",
+      "source": "build-dashboard",
+      "action": "template-drift",
+      "details": "Drift: 9%, 19 drifted templates",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-07T04:58:21.011Z",
+      "source": "build-dashboard",
+      "action": "dora-metrics",
+      "details": "DORA: high, deploy 0/wk, lead 19.4h, MTTR 10.4h",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-07T04:58:42.744Z",
+      "source": "build-dashboard",
+      "action": "cost-monitor",
+      "details": "CI cost: 42961min total, 351min wasted, ~$327.69/mo",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-07T05:00:13.667Z",
+      "source": "build-dashboard",
+      "action": "compliance-report",
+      "details": "Compliance: avg 28/100, branch protection 0/24, CI 22/24, review coverage 0%",
+      "status": "warning"
+    },
+    {
+      "timestamp": "2026-12-07T05:00:14.298Z",
+      "source": "scan-and-configure",
+      "action": "recommendations-generated",
+      "details": "248 recommendations across 39 repos (4 critical, 184 high)",
+      "status": "success"
+    },
+    {
+      "timestamp": "2026-12-07T05:00:56.425Z",
+      "source": "build-dashboard",
+      "action": "dashboard-built",
+      "details": "38 projects, avg health 58",
+      "status": "warning"
     }
   ]
 }
