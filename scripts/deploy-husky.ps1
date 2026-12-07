@@ -23,15 +23,9 @@ $ProjectsRoot = "D:\Projects"
 $NodeProjects = @(
     @{ Name = "CasaSync"; Scripts = @("lint", "typecheck") },
     @{ Name = "Lecteur_Magic"; Scripts = @("lint") },
-    @{ Name = "API_Claude"; Scripts = @("typecheck") },
-    @{ Name = "MCP_Quota_Claude"; Scripts = @("lint") },
-    @{ Name = "Statusline"; Scripts = @("lint") },
     @{ Name = "DevOps-Factory"; Scripts = @("lint", "typecheck") },
     @{ Name = "Site_Greg-Assainissement"; Scripts = @("lint") },
-    @{ Name = "Site_1970_Plomberie"; Scripts = @() },
-    @{ Name = "Thumbfast_createur_images"; Scripts = @("lint") },
-    @{ Name = "Utilitaire_Webapp"; Scripts = @("lint") },
-    @{ Name = "test_codingmenace"; Scripts = @("lint") }
+    @{ Name = "Thumbfast_createur_images"; Scripts = @("lint") }
 )
 
 function Test-HasHusky($projectPath) {

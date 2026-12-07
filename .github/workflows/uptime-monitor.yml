@@ -32,7 +32,9 @@ jobs:
         run: |
           URL="${{ matrix.url }}"
           START=$(date +%s%N)
-          STATUS=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "$URL" || echo "000")
+          # Follow redirects (both sites answer 307: apex -> www, livret -> /fr);
+          # the final status is what counts. Any 2xx is up.
+          STATUS=$(curl -sL --max-redirs 5 -o /dev/null -w "%{http_code}" --max-time 30 "$URL" || echo "000")
           END=$(date +%s%N)
           DURATION=$(( (END - START) / 1000000 ))
 
@@ -40,7 +42,7 @@ jobs:
           echo "duration=$DURATION" >> $GITHUB_OUTPUT
           echo "${{ matrix.name }}: HTTP $STATUS (${DURATION}ms)"
 
-          if [ "$STATUS" != "200" ]; then
+          if [ "$STATUS" -lt 200 ] || [ "$STATUS" -ge 300 ]; then
             echo "is_down=true" >> $GITHUB_OUTPUT
           else
             echo "is_down=false" >> $GITHUB_OUTPUT
